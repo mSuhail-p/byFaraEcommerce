@@ -1,0 +1,366 @@
+[
+  {
+    "slug": "botanical-pyjama-set",
+    "name": "Botanical Pyjama Set",
+    "collection": "pyjama-sets",
+    "source": {
+      "page": 1,
+      "model": "19-1"
+    },
+    "description": "A short-sleeve wrap-front top with matching trousers in a trailing botanical print.",
+    "photos": [
+      {
+        "xref": 82,
+        "alt": "Cream botanical-print pyjama set with matching trousers"
+      }
+    ]
+  },
+  {
+    "slug": "rose-bear-pyjama-set",
+    "name": "Rose Bear Pyjama Set",
+    "collection": "pyjama-sets",
+    "source": {
+      "page": 25,
+      "model": "06-3"
+    },
+    "description": "A collared pyjama top in a rose-pink teddy bear print, pictured with trousers and shorts.",
+    "colours": [
+      "Rose Pink"
+    ],
+    "photos": [
+      {
+        "xref": 1793,
+        "alt": "Rose-pink teddy bear print pyjama set in a sunlit bedroom"
+      },
+      {
+        "xref": 1795,
+        "alt": "Rose-pink teddy bear print pyjama top pictured with matching shorts"
+      }
+    ]
+  },
+  {
+    "slug": "contrast-trim-pyjama-set",
+    "name": "Piped Pyjama Set",
+    "collection": "pyjama-sets",
+    "source": {
+      "page": 5,
+      "model": "38-1"
+    },
+    "description": "A button-front pyjama top with piped edges and straight-leg trousers.",
+    "photos": [
+      {
+        "xref": 414,
+        "alt": "Blush pyjama set with piped edges"
+      },
+      {
+        "xref": 416,
+        "alt": "Side view of the blush piped pyjama set"
+      },
+      {
+        "xref": 418,
+        "alt": "Light-coloured piped pyjama set beside a bed"
+      }
+    ]
+  },
+  {
+    "slug": "sunday-pyjama-set",
+    "name": "Sunday Pyjama Set",
+    "collection": "pyjama-sets",
+    "source": {
+      "page": 5,
+      "model": "38-2"
+    },
+    "description": "A long-sleeve button-front top and matching trousers in understated colours.",
+    "photos": [
+      {
+        "xref": 420,
+        "alt": "Ivory long-sleeve pyjama set"
+      },
+      {
+        "xref": 422,
+        "alt": "Soft pink long-sleeve pyjama set"
+      },
+      {
+        "xref": 424,
+        "alt": "Light green long-sleeve pyjama set"
+      }
+    ]
+  },
+  {
+    "slug": "ribbon-stripe-pyjama-set",
+    "name": "Ribbon Stripe Pyjama Set",
+    "collection": "pyjama-sets",
+    "source": {
+      "page": 25,
+      "model": "06-2"
+    },
+    "description": "A button-front pyjama style with pastel pink stripes, pictured with trousers and shorts.",
+    "colours": [
+      "Pastel Pink Stripes"
+    ],
+    "photos": [
+      {
+        "xref": 1799,
+        "alt": "Pastel-striped pyjama top and trousers"
+      },
+      {
+        "xref": 1797,
+        "alt": "Striped pyjama top pictured with matching shorts"
+      }
+    ]
+  },
+  {
+    "slug": "petal-print-nightdress",
+    "name": "Petal Print Nightdress",
+    "collection": "nightdresses",
+    "source": {
+      "page": 12,
+      "model": "51-5"
+    },
+    "description": "A short-sleeve nightdress with a rounded neckline and an all-over floral print.",
+    "photos": [
+      {
+        "xref": 928,
+        "alt": "Light floral-print nightdress with short sleeves"
+      }
+    ]
+  },
+  {
+    "slug": "gathered-nightdress",
+    "name": "Gathered Nightdress",
+    "collection": "nightdresses",
+    "coverPhotoIndex": 1,
+    "source": {
+      "page": 21,
+      "model": "03-1"
+    },
+    "description": "A short-sleeve nightdress with a gathered front and a small bow at the neckline.",
+    "colours": [
+      "Blush Pink",
+      "Muted Blue",
+      "Soft Cream"
+    ],
+    "photos": [
+      {
+        "xref": 1561,
+        "alt": "Soft cream nightdress with a gathered front"
+      },
+      {
+        "xref": 1562,
+        "alt": "Muted blue gathered nightdress on a seated model"
+      },
+      {
+        "xref": 1563,
+        "alt": "Blush pink gathered nightdress"
+      }
+    ]
+  },
+  {
+    "slug": "weekend-nightdress",
+    "name": "Weekend Nightdress",
+    "collection": "nightdresses",
+    "source": {
+      "page": 22,
+      "model": "03-11"
+    },
+    "description": "An easy short-sleeve nightdress with a gathered yoke and a flowing skirt.",
+    "colours": [
+      "Sage Green",
+      "Soft Peach",
+      "Warm Beige"
+    ],
+    "photos": [
+      {
+        "xref": 1603,
+        "alt": "Seated model in the soft peach short-sleeve nightdress"
+      },
+      {
+        "xref": 1589,
+        "alt": "Sage green short-sleeve nightdress"
+      },
+      {
+        "xref": 1588,
+        "alt": "Warm beige short-sleeve nightdress"
+      }
+    ]
+  },
+  {
+    "slug": "veranda-nightdress",
+    "name": "Veranda Nightdress",
+    "collection": "nightdresses",
+    "source": {
+      "page": 22,
+      "model": "03-5"
+    },
+    "description": "A relaxed nightdress with short sleeves and vertical gathers at the neckline.",
+    "colours": [
+      "Olive Green",
+      "Rose Pink",
+      "Soft Mint Green"
+    ],
+    "photos": [
+      {
+        "xref": 1593,
+        "alt": "Olive green nightdress on a seated model"
+      },
+      {
+        "xref": 1594,
+        "alt": "Rose pink Veranda nightdress"
+      },
+      {
+        "xref": 1595,
+        "alt": "Soft mint green Veranda nightdress"
+      }
+    ]
+  },
+  {
+    "slug": "sage-lounge-set",
+    "name": "Sage Lounge Set",
+    "collection": "loungewear",
+    "source": {
+      "page": 14,
+      "model": "54-2"
+    },
+    "description": "A graphic short-sleeve top pictured with patterned trousers and shorts.",
+    "photos": [
+      {
+        "xref": 1081,
+        "alt": "Printed sage lounge top and shorts"
+      },
+      {
+        "xref": 1083,
+        "alt": "Seated view of the printed lounge set"
+      }
+    ]
+  },
+  {
+    "slug": "slate-lounge-set",
+    "name": "Slate Lounge Set",
+    "collection": "loungewear",
+    "source": {
+      "page": 14,
+      "model": "54-4"
+    },
+    "description": "A relaxed short-sleeve top pictured with matching trousers and shorts.",
+    "photos": [
+      {
+        "xref": 1093,
+        "alt": "Grey lounge top with full-length trousers"
+      },
+      {
+        "xref": 1095,
+        "alt": "Grey lounge top with matching shorts"
+      }
+    ]
+  },
+  {
+    "slug": "blue-morning-lounge-set",
+    "name": "Blue Morning Lounge Set",
+    "collection": "loungewear",
+    "source": {
+      "page": 28,
+      "model": "04-1"
+    },
+    "description": "A light blue lounge top with a tie at the neckline, pictured with trousers and shorts.",
+    "colours": [
+      "Light Blue"
+    ],
+    "photos": [
+      {
+        "xref": 2029,
+        "alt": "Light blue lounge top with a tie neckline and matching trousers"
+      },
+      {
+        "xref": 2031,
+        "alt": "Light blue lounge top pictured with shorts"
+      }
+    ]
+  },
+  {
+    "slug": "peach-morning-lounge-set",
+    "name": "Peach Morning Lounge Set",
+    "collection": "loungewear",
+    "source": {
+      "page": 28,
+      "model": "04-5"
+    },
+    "description": "A short-sleeve button-front lounge top pictured with trousers and shorts.",
+    "colours": [
+      "Peach Blush"
+    ],
+    "photos": [
+      {
+        "xref": 2045,
+        "alt": "Peach blush lounge top with trousers"
+      },
+      {
+        "xref": 2047,
+        "alt": "Peach blush lounge top pictured with shorts"
+      }
+    ]
+  },
+  {
+    "slug": "garnet-pyjama-set",
+    "name": "Garnet Pyjama Set",
+    "collection": "plus-size",
+    "source": {
+      "page": 6,
+      "model": "40-1"
+    },
+    "description": "A notch-collar pyjama top and matching full-length trousers, pictured in three colourways.",
+    "photos": [
+      {
+        "xref": 485,
+        "alt": "Deep red short-sleeve pyjama top with matching trousers"
+      },
+      {
+        "xref": 487,
+        "alt": "Dark colourway of the Garnet Pyjama Set"
+      },
+      {
+        "xref": 497,
+        "alt": "Warm brown colourway of the Garnet Pyjama Set"
+      }
+    ]
+  },
+  {
+    "slug": "dusk-pyjama-set",
+    "name": "Dusk Pyjama Set",
+    "collection": "plus-size",
+    "source": {
+      "page": 6,
+      "model": "40-2"
+    },
+    "description": "A button-front pyjama set with short sleeves and straight-leg trousers.",
+    "photos": [
+      {
+        "xref": 489,
+        "alt": "Dark patterned short-sleeve pyjama set with trousers"
+      },
+      {
+        "xref": 491,
+        "alt": "Red colourway of the Dusk Pyjama Set"
+      }
+    ]
+  },
+  {
+    "slug": "moonflower-pyjama-set",
+    "name": "Moonflower Pyjama Set",
+    "collection": "plus-size",
+    "source": {
+      "page": 6,
+      "model": "40-3"
+    },
+    "description": "A short-sleeve pyjama top with a notch collar and matching patterned trousers.",
+    "photos": [
+      {
+        "xref": 493,
+        "alt": "Blue patterned pyjama set with matching trousers"
+      },
+      {
+        "xref": 495,
+        "alt": "Red colourway of the Moonflower Pyjama Set"
+      }
+    ]
+  }
+]

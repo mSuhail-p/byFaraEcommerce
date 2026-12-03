@@ -1,0 +1,18 @@
+{
+  "botanical-pyjama-set": { "photoIndex": 0, "contain": true, "background": "#e2d7cb" },
+  "rose-bear-pyjama-set": { "photoIndex": 1, "position": "50% 52%" },
+  "contrast-trim-pyjama-set": { "photoIndex": 1, "position": "50% 67%" },
+  "sunday-pyjama-set": { "photoIndex": 0, "contain": true, "background": "#e0d6ca" },
+  "ribbon-stripe-pyjama-set": { "photoIndex": 0, "contain": true, "background": "#e9ded1" },
+  "petal-print-nightdress": { "photoIndex": 0, "position": "50% 50%" },
+  "gathered-nightdress": { "photoIndex": 1, "crop": { "x": 78, "y": 0, "width": 450, "height": 600 } },
+  "weekend-nightdress": { "photoIndex": 0, "crop": { "x": 93, "y": 0, "width": 450, "height": 600 } },
+  "veranda-nightdress": { "photoIndex": 0, "crop": { "x": 86, "y": 0, "width": 450, "height": 600 } },
+  "sage-lounge-set": { "photoIndex": 0, "position": "50% 53%" },
+  "slate-lounge-set": { "photoIndex": 1, "position": "50% 14%" },
+  "blue-morning-lounge-set": { "photoIndex": 0, "contain": true, "background": "#ece3d8" },
+  "peach-morning-lounge-set": { "photoIndex": 1, "position": "50% 0%" },
+  "garnet-pyjama-set": { "photoIndex": 2, "position": "50% 36%" },
+  "dusk-pyjama-set": { "photoIndex": 1, "position": "50% 94%" },
+  "moonflower-pyjama-set": { "photoIndex": 0, "position": "50% 40%" }
+}
